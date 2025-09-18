@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Ado4"/>
+        <attribute name="authors" value="alex.sviana1"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-09 11:17:45 "/>
+        <attribute name="created" value="YWxleC5zdmlhbmExO0NBUzA3Mjg4NzFXMTEtMTsyMDI1LTA5LTA5OyIxMDo1OToyMSAiOzMyMjY="/>
+        <attribute name="edited" value="YWxleC5zdmlhbmExO0NBUzA3Mjg4NzFXMTEtMTsyMDI1LTA5LTA5OyIxMToxNzo0NSAiOzE7MzMzNQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Bem vindo, escolha entre um jogo dos listados para alugar /1 - Coup /2- Lhamas /3- trio&quot;" newline="True"/>
+            <declare name="opcao" type="Integer" array="False" size=""/>
+            <input variable="opcao"/>
+            <if expression="opcao == 1">
+                <then>
+                    <output expression="&quot;Voc&#234; escolheu Coup&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="opcao == 2">
+                        <then>
+                            <output expression="&quot;Voc&#234; escolheu Lhama&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="opcao == 3">
+                                <then>
+                                    <output expression="&quot;Voc&#234; escolheu Trio&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;op&#231;&#227;o invalida&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="&quot;Muito obrigado por vir, volte sempre ;)&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

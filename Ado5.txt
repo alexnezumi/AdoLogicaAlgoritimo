@@ -1,0 +1,25 @@
+Declarar as variais da altura, comprimento, area e latas.
+Solicitar o altura da parede
+Atribui o valor da altura
+Solicitar o comprimento da parede
+Atribui o do comprimento
+Atribui a conta da area (altura * comprimento)
+divide a area pela cobertura de uma lata (area/1.6 )
+Mostrar resultado na tela
+
+area, altura, comprimento,latas:double;
+
+Escreva("Informe a altura da parede (em metros): ")
+Leia(altura)
+  
+Escreva("Informe o comprimento da parede (em metros): ")
+Leia(comprimento)
+  
+area <- altura * comprimento
+latas <- área / 1.6
+
+Escreva("Quantidade de latas necessárias: ", latas_necessarias)
+
+
+
+
